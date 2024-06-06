@@ -3,7 +3,7 @@
 ## Introduction: 
 VDS is a system developed by gamerbenyt in Python, aimed at voice recognition and matching voices with names from a JSON database.
 
-## Key Features:
+# Key Features:
 
 ## Voice Recognition:
 Utilizes advanced voice recognition technology.
