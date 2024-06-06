@@ -16,6 +16,7 @@ Coded in Python for efficiency and versatility.
 
 ### About the Project: The VDS project provides a user-friendly way to interact with data through voice commands.
 
-## Get Started: Explore our wiki to discover more about the features and functionality of the Voice Detection System.
+## Get Started: 
+Explore our wiki to discover more about the features and functionality of the Voice Detection System.
 
 ## Join us in exploring the capabilities of voice recognition technology with VDS
